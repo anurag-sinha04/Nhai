@@ -1,0 +1,7 @@
+data_inbox/*
+!data_inbox/.gitkeep
+__pycache__/
+*.pyc
+.dprcheck_cache/
+output/
+.pytest_cache/

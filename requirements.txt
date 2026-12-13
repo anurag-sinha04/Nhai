@@ -1,0 +1,9 @@
+openpyxl>=3.1
+pandas>=2.0
+streamlit>=1.30
+pytesseract>=0.3
+opencv-python-headless>=4.8
+numpy>=1.24
+pillow>=10
+pytest>=7
+# system packages: poppler-utils (pdftotext, pdftoppm), tesseract-ocr

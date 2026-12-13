@@ -1,0 +1,3379 @@
+{
+ "meta": {
+  "Tool": "dprcheck 0.1.0",
+  "Run date": "2026-12-13",
+  "Documents analysed": "Schedule A (Schedule_A__NH-753B_.pdf, identified by file name), Schedule B (Schedule_B__NH-753B_.pdf, identified by file name), Schedule C (Schedule_C__NH-753B_.pdf, identified by file name), Schedule D (Schedule_D__NH-753B_.pdf, identified by file name), Curve Report (Curve_Reports_NH-753B.xlsx, identified by file name), TCS Drawings (NH_753B_TCS_-02-09-2026.pdf, identified by file name), Pavement Design Report (NH_753B_-_Pavement_Design_Report.pdf, identified by file name), TCS Schedule (TCS_Schedule_NH-753B__02-09-2026_.pdf, identified by file name), DPR Main Report (NH_753B_Draft_DPR__Main_Report_-R1.pdf, identified by file name), Cost Estimate (Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx, identified by file name)",
+  "Input": "14 PDF/Excel files, 0 zip archive(s) unpacked, 0 other files ignored",
+  "Duplicate documents ignored": "none",
+  "Files seen but not recognised": "NH_753B_-_Plan___Profile.pdf; Hackathon_Notice_extended.pdf; NH_753B_Traffic_Survey_Report.pdf; Netrang_Road_Furniture_Drawing.pdf",
+  "Documents not found": "none",
+  "Rules skipped (documents missing)": "none",
+  "Rules failed": "none",
+  "Run time (s)": 32,
+  "Stage times (s)": "unpack 0, checks 32"
+ },
+ "extraction_health": [
+  {
+   "document": "TCS Schedule",
+   "item": "TCS schedule rows",
+   "count": 126,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "Para 2.10 TCS table rows",
+   "count": 126,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule A",
+   "item": "land-use rows",
+   "count": 50,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule A",
+   "item": "ROW rows",
+   "count": 33,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule A",
+   "item": "existing carriageway rows",
+   "count": 6,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule A",
+   "item": "culvert rows",
+   "count": 92,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule A",
+   "item": "minor-bridge rows",
+   "count": 21,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule A",
+   "item": "structure-count lines",
+   "count": 8,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule A",
+   "item": "junction rows",
+   "count": 50,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "VUP rows",
+   "count": 7,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "LVUP rows",
+   "count": 12,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "PUP rows",
+   "count": 12,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "junctions below structures",
+   "count": 23,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "bridge reconstruction rows",
+   "count": 19,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "new major-bridge rows",
+   "count": 5,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "box-culvert rows",
+   "count": 92,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "pipe-culvert rows",
+   "count": 22,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "structure summary lines",
+   "count": 13,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "minimum-crust lines",
+   "count": 5,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule B",
+   "item": "service-road rows",
+   "count": 8,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule C",
+   "item": "sign categories with totals",
+   "count": 10,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule C",
+   "item": "plantation rows",
+   "count": 69,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule C",
+   "item": "bus-shelter rows",
+   "count": 21,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule C",
+   "item": "km/hm marker lines",
+   "count": 3,
+   "status": "OK"
+  },
+  {
+   "document": "Schedule D",
+   "item": "design-speed rows",
+   "count": 14,
+   "status": "OK"
+  },
+  {
+   "document": "TCS Drawings",
+   "item": "drawings identified (TCS-n caption)",
+   "count": 19,
+   "status": "OK"
+  },
+  {
+   "document": "Cost Estimate",
+   "item": "bridge rows",
+   "count": 31,
+   "status": "OK"
+  },
+  {
+   "document": "Cost Estimate",
+   "item": "culvert rows",
+   "count": 117,
+   "status": "OK"
+  },
+  {
+   "document": "Cost Estimate",
+   "item": "grade-separator rows",
+   "count": 35,
+   "status": "OK"
+  },
+  {
+   "document": "Cost Estimate",
+   "item": "lane-configuration rows",
+   "count": 19,
+   "status": "OK"
+  },
+  {
+   "document": "Curve Report",
+   "item": "curve elements",
+   "count": 343,
+   "status": "OK"
+  }
+ ],
+ "observations": [
+  {
+   "rule_id": "COST-01",
+   "title": "Cost estimate workbook contains broken formulas",
+   "severity": "Critical",
+   "category": "Estimate integrity",
+   "finding": "1,321 cells in 36 of 74 sheets show spreadsheet errors (#REF!, #N/A, #DIV/0!). Largest: 'MEAS. OF FURNITURE' (264), 'Mes-SR(Wid)' (145), 'Summ-Junction' (140), 'Ch. Retaining wall' (137), 'CD Works' (132), 'Normative' (84).",
+   "evidence": [
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'MEAS. OF FURNITURE'",
+     "value": "264 error cells, e.g. A1, B11, C11, F11, I11, B12"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Mes-SR(Wid)'",
+     "value": "145 error cells, e.g. F10, G10, I10, B11, C11, F11"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Summ-Junction'",
+     "value": "140 error cells, e.g. A1, C10, C11, C12, C13, C14"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Ch. Retaining wall'",
+     "value": "137 error cells, e.g. A1, H33, H34, H35, H36, H37"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'CD Works'",
+     "value": "132 error cells, e.g. P6, V6, P7, V7, P8, V8"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Normative'",
+     "value": "84 error cells, e.g. A12, C14, F14, G14, I14, C16"
+    }
+   ],
+   "requirement": "Estimate must be arithmetically traceable before appraisal (DPR cost estimate / BOQ).",
+   "action": "Repair the broken links, re-calculate the workbook and re-issue; confirm that no total in the summary sheets depends on an error cell.",
+   "confidence": "High",
+   "obs_id": "OBS-001",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "The cost-estimate Excel file has cells that show an error (like #REF!) instead of a number.",
+   "where": [
+    "Cost Estimate, Sheet 'MEAS. OF FURNITURE'  ->  264 error cells, e.g. A1, B11, C11, F11, I11, B12",
+    "Cost Estimate, Sheet 'Mes-SR(Wid)'  ->  145 error cells, e.g. F10, G10, I10, B11, C11, F11",
+    "Cost Estimate, Sheet 'Summ-Junction'  ->  140 error cells, e.g. A1, C10, C11, C12, C13, C14",
+    "Cost Estimate, Sheet 'Ch. Retaining wall'  ->  137 error cells, e.g. A1, H33, H34, H35, H36, H37",
+    "Cost Estimate, Sheet 'CD Works'  ->  132 error cells, e.g. P6, V6, P7, V7, P8, V8",
+    "Cost Estimate, Sheet 'Normative'  ->  84 error cells, e.g. A12, C14, F14, G14, I14, C16"
+   ],
+   "why": "If a total depends on an error cell, the estimate may be wrong or incomplete.",
+   "check": "Open the Excel file, go to the sheet named, press Ctrl+F, search for #REF! (then #N/A), click Find All.",
+   "meaning": "Must be fixed before the DPR can be approved."
+  },
+  {
+   "rule_id": "COST-02",
+   "title": "Cost workbook carries text from other projects",
+   "severity": "Critical",
+   "category": "Estimate integrity",
+   "finding": "The workbook contains project names / locations that do not belong to NH-753B (Gujarat): sheet 'Normative' B39: \"At Vissannapeta & Putrela Ponds\"; sheet 'Mes-Toll' A1: \"Construction of new Six-lane Access Controlled Capital Region Ring Roa\"; sheet 'Summ-Junction' S7: \"NH-27 (With SR)\"; sheet 'Summ-Junction' S8: \"NH-27\"; sheet 'Summ-Junction' S10: \"Amingaon-Doul Gobinda Road\"; sheet 'Summ-Junction' S22: \"Proposed 4 lane widening Assam mala\". This indicates that parts of the estimate were copied from other DPRs and may carry their rates or quantities.",
+   "evidence": [
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Normative' cell B39",
+     "value": "Vissannapeta: At Vissannapeta & Putrela Ponds"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Mes-Toll' cell A1",
+     "value": "Odisha: Construction of new Six-lane Access Controlled Capital Region Ring Roa"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Summ-Junction' cell S7",
+     "value": "NH-27: NH-27 (With SR)"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Summ-Junction' cell S8",
+     "value": "NH-27: NH-27"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Summ-Junction' cell S10",
+     "value": "Amingaon: Amingaon-Doul Gobinda Road"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Summ-Junction' cell S22",
+     "value": "Assam: Proposed 4 lane widening Assam mala"
+    }
+   ],
+   "requirement": "Estimate must relate only to the project under appraisal.",
+   "action": "Remove or replace the foreign content and verify every quantity/rate in the affected sheets against the NH-753B schedules.",
+   "confidence": "High",
+   "obs_id": "OBS-002",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "The cost-estimate Excel file contains names of other projects (copied from older estimates).",
+   "where": [
+    "Cost Estimate, Sheet 'Normative' cell B39  ->  Vissannapeta: At Vissannapeta & Putrela Ponds",
+    "Cost Estimate, Sheet 'Mes-Toll' cell A1  ->  Odisha: Construction of new Six-lane Access Controlled Capital Region Ring Roa",
+    "Cost Estimate, Sheet 'Summ-Junction' cell S7  ->  NH-27: NH-27 (With SR)",
+    "Cost Estimate, Sheet 'Summ-Junction' cell S8  ->  NH-27: NH-27",
+    "Cost Estimate, Sheet 'Summ-Junction' cell S10  ->  Amingaon: Amingaon-Doul Gobinda Road",
+    "Cost Estimate, Sheet 'Summ-Junction' cell S22  ->  Assam: Proposed 4 lane widening Assam mala"
+   ],
+   "why": "Rates or quantities from another project may have been carried over by mistake.",
+   "check": "Open the sheet and cell shown and read the text; compare it with this project's name (NH-753B, Gujarat).",
+   "meaning": "Must be fixed before the DPR can be approved."
+  },
+  {
+   "rule_id": "COST-03",
+   "title": "Workbook 'TCS Schedule' sheet does not describe this project",
+   "severity": "Critical",
+   "category": "Estimate integrity",
+   "finding": "The 'TCS Schedule' sheet has 53 rows spanning chainages 136+100 to 170+823; none of them match the project TCS schedule exactly, although 53 fall inside the project limits (116+670-172+900); 35 rows describe widening to six lanes (this project is 2-lane to 4-lane). The 'Lane Configuration' sheet, in contrast, uses the correct TCS-1 to TCS-13 lengths, so two inconsistent sources of TCS data co-exist in the workbook.",
+   "evidence": [
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'TCS Schedule' row 7",
+     "value": "136+100-138+100 TCS-1 Widening of the existing 4-lane carriageway to 6-l"
+    },
+    {
+     "doc": "TCS Schedule",
+     "file": "TCS_Schedule_NH-753B__02-09-2026_.pdf",
+     "page": 1,
+     "ref": "Rows 1-126",
+     "value": "116+670-172+900"
+    }
+   ],
+   "requirement": "Quantities must be derived from the approved TCS schedule.",
+   "action": "Delete or rebuild the stale sheet and confirm that no quantity sheet references it.",
+   "confidence": "High",
+   "obs_id": "OBS-003",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "One sheet of the cost-estimate file ('TCS Schedule') describes a different road, not this project.",
+   "where": [
+    "Cost Estimate, Sheet 'TCS Schedule' row 7  ->  136+100-138+100 TCS-1 Widening of the existing 4-lane carriageway to 6-l",
+    "TCS Schedule, page 1, Rows 1-126  ->  116+670-172+900"
+   ],
+   "why": "If quantities are taken from that sheet, the estimate is for the wrong road.",
+   "check": "Open the sheet 'TCS Schedule' in the estimate and compare its chainages with the project TCS schedule.",
+   "meaning": "Must be fixed before the DPR can be approved."
+  },
+  {
+   "rule_id": "FAC-01",
+   "title": "Toll-plaza service road has no matching typical cross section",
+   "severity": "Major",
+   "category": "Cross-document",
+   "finding": "Schedule C requires a 7.0 m service road on both sides of the toll lanes between Ch 140+840 and 141+840 (1.00 km). The TCS schedule applies only TCS-1, TCS-5 over this stretch - none has a service road, and the service-road widths used elsewhere are 5.5 m and 7.5 m (Schedule B para 2.8.2 does not list this stretch).",
+   "evidence": [
+    {
+     "doc": "Schedule C",
+     "file": "Schedule_C__NH-753B_.pdf",
+     "page": 3,
+     "ref": "Para 2 toll plaza sub-items, item 2 'Service Road'",
+     "value": "7.0 m, 140+840-141+840"
+    },
+    {
+     "doc": "TCS Schedule",
+     "file": "TCS_Schedule_NH-753B__02-09-2026_.pdf",
+     "page": 3,
+     "ref": "Sr. 62",
+     "value": "140+640-141+310 TCS-1"
+    },
+    {
+     "doc": "TCS Schedule",
+     "file": "TCS_Schedule_NH-753B__02-09-2026_.pdf",
+     "page": 3,
+     "ref": "Sr. 63",
+     "value": "141+310-141+590 TCS-5"
+    },
+    {
+     "doc": "TCS Schedule",
+     "file": "TCS_Schedule_NH-753B__02-09-2026_.pdf",
+     "page": 3,
+     "ref": "Sr. 64",
+     "value": "141+590-141+890 TCS-1"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 7,
+     "ref": "Para 2.8.2 service-road table",
+     "value": "stretch not listed"
+    }
+   ],
+   "requirement": "Schedule C para 2.1 (toll plaza sub-items); Schedule B para 2.8 (service roads by TCS).",
+   "action": "Add a TCS and a service-road entry (Schedule B 2.8.2) for 140+840-141+840, or correct Schedule C; check land (PROW) and the estimate for this length.",
+   "confidence": "High",
+   "obs_id": "OBS-004",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A facility asked for in Schedule C (toll-plaza service road) has no matching cross section in the TCS schedule.",
+   "where": [
+    "Schedule C, page 3, Para 2 toll plaza sub-items, item 2 'Service Road'  ->  7.0 m, 140+840-141+840",
+    "TCS Schedule, page 3, Sr. 62  ->  140+640-141+310 TCS-1",
+    "TCS Schedule, page 3, Sr. 63  ->  141+310-141+590 TCS-5",
+    "TCS Schedule, page 3, Sr. 64  ->  141+590-141+890 TCS-1",
+    "Schedule B, page 7, Para 2.8.2 service-road table  ->  stretch not listed"
+   ],
+   "why": "Without a cross section the road width, land and cost for it are not defined.",
+   "check": "Look at the chainage range given and check which TCS the TCS schedule uses there.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "GEO-01",
+   "title": "Design-speed stretches in the alignment report are missing from Schedule D",
+   "severity": "Major",
+   "category": "Cross-document",
+   "finding": "The alignment report (sheet HCR) assigns 80 km/h to 16 stretches totalling 23,957 m; Schedule D Annex-II lists 14 stretches totalling 24,756 m. Only 20,913 m is common. Stretches designed for 80 km/h in the report but not (or only partly) in Schedule D: 132+106.92-132+379.09 (272 m); 150+713.29-153+147.46 (2,434 m); 158+857.97-159+278.62 (421 m); 164+398.28-165+030.26 (632 m). Conversely, Schedule D stretches that the report mostly shows at 100 km/h: 126+500-126+780 (only 59% at 80 km/h); 166+280-167+120 (only 27% at 80 km/h).",
+   "evidence": [
+    {
+     "doc": "Schedule D",
+     "file": "Schedule_D__NH-753B_.pdf",
+     "page": 11,
+     "ref": "Annex-II design-speed table",
+     "value": "24,756 m at 80 km/h"
+    },
+    {
+     "doc": "Curve Report",
+     "file": "Curve_Reports_NH-753B.xlsx",
+     "page": null,
+     "ref": "Sheet 'HCR' 80 km/h rows",
+     "value": "132+106.92-132+379.09"
+    },
+    {
+     "doc": "Curve Report",
+     "file": "Curve_Reports_NH-753B.xlsx",
+     "page": null,
+     "ref": "Sheet 'HCR' 80 km/h rows",
+     "value": "150+713.29-153+147.46"
+    },
+    {
+     "doc": "Curve Report",
+     "file": "Curve_Reports_NH-753B.xlsx",
+     "page": null,
+     "ref": "Sheet 'HCR' 80 km/h rows",
+     "value": "158+857.97-159+278.62"
+    },
+    {
+     "doc": "Curve Report",
+     "file": "Curve_Reports_NH-753B.xlsx",
+     "page": null,
+     "ref": "Sheet 'HCR' 80 km/h rows",
+     "value": "164+398.28-165+030.26"
+    }
+   ],
+   "requirement": "Schedule B para 2.2 (design speed 100 km/h except as listed in Schedule D) and Schedule D Annex-II.",
+   "action": "Reconcile the design speed adopted for geometry (HCR) with the deviation table; the deviation table is what the Concessionaire is bound to. Re-verify sight distance and curve checks for the affected stretches.",
+   "confidence": "High",
+   "obs_id": "OBS-005",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "The stretches designed for 80 km/h in the alignment report are not the same as the stretches listed in Schedule D.",
+   "where": [
+    "Schedule D, page 11, Annex-II design-speed table  ->  24,756 m at 80 km/h",
+    "Curve Report, Sheet 'HCR' 80 km/h rows  ->  132+106.92-132+379.09",
+    "Curve Report, Sheet 'HCR' 80 km/h rows  ->  150+713.29-153+147.46",
+    "Curve Report, Sheet 'HCR' 80 km/h rows  ->  158+857.97-159+278.62",
+    "Curve Report, Sheet 'HCR' 80 km/h rows  ->  164+398.28-165+030.26"
+   ],
+   "why": "Design speed controls curve radius and sight distance; the contract follows Schedule D.",
+   "check": "Compare the 80 km/h chainages in Schedule D Annex-II with the 'HCR' sheet of the curve report.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "REF-02",
+   "title": "Schedule D names two different Manuals as the governing design Manual",
+   "severity": "Major",
+   "category": "Reference consistency",
+   "finding": "Schedule D para 2(a) says the project shall conform to the two-laning Manual IRC:SP:73-2018 'referred to herein as the manual', whereas Annexure-I para 1 applies the four-laning Manual IRC:SP:84-2019 as the 'Manual'. The project is a four-laning upgrade.",
+   "evidence": [
+    {
+     "doc": "Schedule D",
+     "file": "Schedule_D__NH-753B_.pdf",
+     "page": 1,
+     "ref": "Para 2(a)",
+     "value": "IRC:SP:73-2018 (two laning)"
+    },
+    {
+     "doc": "Schedule D",
+     "file": "Schedule_D__NH-753B_.pdf",
+     "page": 2,
+     "ref": "Annexure-I para 1",
+     "value": "IRC:SP:84-2019 (four laning)"
+    }
+   ],
+   "requirement": "The Manual defines the minimum specifications and standards; every 'Manual' reference in the Schedules must point to one document.",
+   "action": "Delete or correct para 2(a) so that the four-laning Manual IRC:SP:84-2019 is the only 'Manual'.",
+   "confidence": "High",
+   "obs_id": "OBS-006",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "Schedule D names two different design manuals as 'the Manual'.",
+   "where": [
+    "Schedule D, page 1, Para 2(a)  ->  IRC:SP:73-2018 (two laning)",
+    "Schedule D, page 2, Annexure-I para 1  ->  IRC:SP:84-2019 (four laning)"
+   ],
+   "why": "Everything is judged against 'the Manual' - it must be one clear document.",
+   "check": "Read Schedule D para 2(a) and Annexure-I para 1 and compare the manual named.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "REF-03",
+   "title": "Eco-Sensitive-Zone clearance is not mentioned in Schedule A Annex-IV",
+   "severity": "Major",
+   "category": "Compliance",
+   "finding": "The DPR records that about 20.54 km of the existing highway passes through the Eco-Sensitive Zone of the Shoolpaneshwar Wildlife Sanctuary and lists an Eco-Sensitive Zone clearance as 'proposal under approval' (and forest diversion 'under process'). Schedule A Annex-IV, which lists the statutory clearances to be obtained before the Appointed Date, mentions only forest clearance.",
+   "evidence": [
+    {
+     "doc": "DPR Main Report",
+     "file": "NH_753B_Draft_DPR__Main_Report_-R1.pdf",
+     "page": 45,
+     "ref": "Para 7.8.15 Forest & Wildlife Clearances, item 4",
+     "value": "ESZ clearance: proposal under approval"
+    },
+    {
+     "doc": "DPR Main Report",
+     "file": "NH_753B_Draft_DPR__Main_Report_-R1.pdf",
+     "page": 12,
+     "ref": "Project summary / para 7.8.4",
+     "value": "20.54 km through Eco-Sensitive Zone"
+    },
+    {
+     "doc": "Schedule A",
+     "file": "Schedule_A__NH-753B_.pdf",
+     "page": 15,
+     "ref": "Annex-IV",
+     "value": "only forest clearance is mentioned"
+    }
+   ],
+   "requirement": "Schedule A para 1.6: statutory clearances required for the project shall be obtained before declaration of the Appointed Date.",
+   "action": "State all applicable clearances (forest, ESZ) in Schedule A Annex-IV with their status.",
+   "confidence": "Medium",
+   "obs_id": "OBS-007",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "The statements about environmental/forest/eco-zone clearances do not agree with each other.",
+   "where": [
+    "DPR Main Report, page 45, Para 7.8.15 Forest & Wildlife Clearances, item 4  ->  ESZ clearance: proposal under approval",
+    "DPR Main Report, page 12, Project summary / para 7.8.4  ->  20.54 km through Eco-Sensitive Zone",
+    "Schedule A, page 15, Annex-IV  ->  only forest clearance is mentioned"
+   ],
+   "why": "Clearances must be in place before work starts; the contract must name the right ones.",
+   "check": "Read Schedule A Annex-IV and Schedule C para 10 (and the DPR clearance table) side by side.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "STR-02",
+   "title": "Major bridge at 133+100: estimate does not follow Schedule B",
+   "severity": "Major",
+   "category": "Cross-document",
+   "finding": "Deck width is 2 x 12.775 = 25.55 m in Schedule B but 21.80 m in the estimate.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 41,
+     "ref": "Para 7.3.2 Additional New Bridges, Sr. 1",
+     "value": "3 x 30 m, width 25.55 m"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Bridge' row 34",
+     "value": "3 x 30 m, width 21.80 m"
+    }
+   ],
+   "requirement": "Schedule B para 7.3.2 is the contractual scope; the estimate must price that scope.",
+   "action": "Re-check the span/width adopted for the estimate; if the estimate is right, revise Schedule B (and the GAD); if Schedule B is right, correct the estimate quantity (slab area) and amount.",
+   "confidence": "High",
+   "obs_id": "OBS-008",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A bridge is described differently (length, spans or width) in Schedule B and in the cost estimate.",
+   "where": [
+    "Schedule B, page 41, Para 7.3.2 Additional New Bridges, Sr. 1  ->  3 x 30 m, width 25.55 m",
+    "Cost Estimate, Sheet 'Bridge' row 34  ->  3 x 30 m, width 21.80 m"
+   ],
+   "why": "The estimate must price what the contract asks for; a different width or span changes cost.",
+   "check": "Compare Schedule B para 7.3 with the same chainage in the estimate sheet 'Bridge'.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "STR-02",
+   "title": "Major bridge at 133+700: estimate does not follow Schedule B",
+   "severity": "Major",
+   "category": "Cross-document",
+   "finding": "Deck width is 2 x 12.775 = 25.55 m in Schedule B but 21.80 m in the estimate.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 41,
+     "ref": "Para 7.3.2 Additional New Bridges, Sr. 2",
+     "value": "5 x 30 m, width 25.55 m"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Bridge' row 35",
+     "value": "5 x 30 m, width 21.80 m"
+    }
+   ],
+   "requirement": "Schedule B para 7.3.2 is the contractual scope; the estimate must price that scope.",
+   "action": "Re-check the span/width adopted for the estimate; if the estimate is right, revise Schedule B (and the GAD); if Schedule B is right, correct the estimate quantity (slab area) and amount.",
+   "confidence": "High",
+   "obs_id": "OBS-009",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A bridge is described differently (length, spans or width) in Schedule B and in the cost estimate.",
+   "where": [
+    "Schedule B, page 41, Para 7.3.2 Additional New Bridges, Sr. 2  ->  5 x 30 m, width 25.55 m",
+    "Cost Estimate, Sheet 'Bridge' row 35  ->  5 x 30 m, width 21.80 m"
+   ],
+   "why": "The estimate must price what the contract asks for; a different width or span changes cost.",
+   "check": "Compare Schedule B para 7.3 with the same chainage in the estimate sheet 'Bridge'.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "STR-02",
+   "title": "Major bridge at 135+540: estimate does not follow Schedule B",
+   "severity": "Major",
+   "category": "Cross-document",
+   "finding": "Span arrangement is 2 x 35 m = 70 m in Schedule B but 2 x 20 m = 40 m in the estimate.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 41,
+     "ref": "Para 7.3.2 Additional New Bridges, Sr. 3",
+     "value": "2 x 35 m, width 25.55 m"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Bridge' row 36",
+     "value": "2 x 20 m, width 25.55 m"
+    }
+   ],
+   "requirement": "Schedule B para 7.3.2 is the contractual scope; the estimate must price that scope.",
+   "action": "Re-check the span/width adopted for the estimate; if the estimate is right, revise Schedule B (and the GAD); if Schedule B is right, correct the estimate quantity (slab area) and amount.",
+   "confidence": "High",
+   "obs_id": "OBS-010",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A bridge is described differently (length, spans or width) in Schedule B and in the cost estimate.",
+   "where": [
+    "Schedule B, page 41, Para 7.3.2 Additional New Bridges, Sr. 3  ->  2 x 35 m, width 25.55 m",
+    "Cost Estimate, Sheet 'Bridge' row 36  ->  2 x 20 m, width 25.55 m"
+   ],
+   "why": "The estimate must price what the contract asks for; a different width or span changes cost.",
+   "check": "Compare Schedule B para 7.3 with the same chainage in the estimate sheet 'Bridge'.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "STR-02",
+   "title": "Major bridge at 147+970: estimate does not follow Schedule B",
+   "severity": "Major",
+   "category": "Cross-document",
+   "finding": "Span arrangement is 3 x 35.35 m = 106.05 m in Schedule B but 3 x 25 m = 75 m in the estimate.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 41,
+     "ref": "Para 7.3.2 Additional New Bridges, Sr. 4",
+     "value": "3 x 35.35 m, width 25.55 m"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Bridge' row 37",
+     "value": "3 x 25 m, width 25.55 m"
+    }
+   ],
+   "requirement": "Schedule B para 7.3.2 is the contractual scope; the estimate must price that scope.",
+   "action": "Re-check the span/width adopted for the estimate; if the estimate is right, revise Schedule B (and the GAD); if Schedule B is right, correct the estimate quantity (slab area) and amount.",
+   "confidence": "High",
+   "obs_id": "OBS-011",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A bridge is described differently (length, spans or width) in Schedule B and in the cost estimate.",
+   "where": [
+    "Schedule B, page 41, Para 7.3.2 Additional New Bridges, Sr. 4  ->  3 x 35.35 m, width 25.55 m",
+    "Cost Estimate, Sheet 'Bridge' row 37  ->  3 x 25 m, width 25.55 m"
+   ],
+   "why": "The estimate must price what the contract asks for; a different width or span changes cost.",
+   "check": "Compare Schedule B para 7.3 with the same chainage in the estimate sheet 'Bridge'.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "STR-02",
+   "title": "12 of 26 minor bridges differ between Schedule B and the estimate",
+   "severity": "Major",
+   "category": "Cross-document",
+   "finding": "Differences found at: 119+192: total span: estimate 13 m vs Schedule B 14 m; deck width: estimate 23.38 m vs Schedule B 33 m | 121+570: deck width: estimate 23.61 m vs Schedule B 22 m (+5.5 m service road) | 126+133: deck width: estimate 35.50 m vs Schedule B 30 m | 127+505: span arrangement: estimate 3x12 vs Schedule B 1x36; deck width: estimate 27.00 m vs Schedule B 22.4 m | 129+848: span arrangement: estimate 2x7 vs Schedule B 1x14; deck width: estimate 30.00 m vs Schedule B 22.4 m (+21 m service road) | 130+575: deck width: estimate 39.50 m vs Schedule B 22.4 m (+21 m service road) | 131+038: deck width: estimate 39.50 m vs Schedule B 24.5 m (+17.1 m service road) | 138+830: total span: estimate 12 m vs Schedule B 10 m | 150+946: deck width: estimate 30.31 m vs Schedule B 20.6 m | 158+450: deck width: estimate 23.30 m vs Schedule B 20.6 m | 166+053: chainage 166+093 (40 m away) | 124+070: deck width: estimate 25.55 m vs Schedule B 22 m.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 40,
+     "ref": "para 7.3.1 reconstruction Sr. 1",
+     "value": "2x7 m, width 33"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Bridge' row 5",
+     "value": "2x6.5 m, width 23.38"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 40,
+     "ref": "para 7.3.1 reconstruction Sr. 2",
+     "value": "2x10 m, width 22"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Bridge' row 6",
+     "value": "2x10 m, width 23.61"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 40,
+     "ref": "para 7.3.1 reconstruction Sr. 4",
+     "value": "3x7 m, width 30"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Bridge' row 7",
+     "value": "3x7 m, width 35.50"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 40,
+     "ref": "para 7.3.1 reconstruction Sr. 5",
+     "value": "1x36 m, width 22.4"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Bridge' row 8",
+     "value": "3x12 m, width 27.00"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 40,
+     "ref": "para 7.3.1 reconstruction Sr. 6",
+     "value": "1x14 m, width 22.4"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Bridge' row 9",
+     "value": "2x7 m, width 30.00"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 40,
+     "ref": "para 7.3.1 reconstruction Sr. 7",
+     "value": "2x6 m, width 22.4"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Bridge' row 10",
+     "value": "2x6 m, width 39.50"
+    }
+   ],
+   "requirement": "Schedule B para 7.3 (structure scope: spans and total proposed width) vs the BOQ quantities.",
+   "action": "Reconcile each listed structure; deck width drives slab area and cost. Differences of up to about 10 m in deck width are present.",
+   "confidence": "High",
+   "obs_id": "OBS-012",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A bridge is described differently (length, spans or width) in Schedule B and in the cost estimate.",
+   "where": [
+    "Schedule B, page 40, para 7.3.1 reconstruction Sr. 1  ->  2x7 m, width 33",
+    "Cost Estimate, Sheet 'Bridge' row 5  ->  2x6.5 m, width 23.38",
+    "Schedule B, page 40, para 7.3.1 reconstruction Sr. 2  ->  2x10 m, width 22",
+    "Cost Estimate, Sheet 'Bridge' row 6  ->  2x10 m, width 23.61",
+    "Schedule B, page 40, para 7.3.1 reconstruction Sr. 4  ->  3x7 m, width 30",
+    "Cost Estimate, Sheet 'Bridge' row 7  ->  3x7 m, width 35.50",
+    "Schedule B, page 40, para 7.3.1 reconstruction Sr. 5  ->  1x36 m, width 22.4",
+    "Cost Estimate, Sheet 'Bridge' row 8  ->  3x12 m, width 27.00",
+    "Schedule B, page 40, para 7.3.1 reconstruction Sr. 6  ->  1x14 m, width 22.4",
+    "Cost Estimate, Sheet 'Bridge' row 9  ->  2x7 m, width 30.00",
+    "Schedule B, page 40, para 7.3.1 reconstruction Sr. 7  ->  2x6 m, width 22.4",
+    "Cost Estimate, Sheet 'Bridge' row 10  ->  2x6 m, width 39.50"
+   ],
+   "why": "The estimate must price what the contract asks for; a different width or span changes cost.",
+   "check": "Compare Schedule B para 7.3 with the same chainage in the estimate sheet 'Bridge'.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "STR-03",
+   "title": "Box culvert at 172+420 is in the estimate but not in Schedule B",
+   "severity": "Major",
+   "category": "Cross-document",
+   "finding": "The estimate includes a 1 x 2 m box culvert (New Construction) at 172+420 that is not listed in Schedule B paras 7.2.5 / 7.2.8 (Schedule B total: 92 box culverts, para 7.7).",
+   "evidence": [
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Culvert' row 126",
+     "value": "172+420 1x2"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 44,
+     "ref": "Para 7.7 summary",
+     "value": "92 box culverts"
+    }
+   ],
+   "requirement": "Estimate must price only the scope defined in Schedule B (and vice-versa).",
+   "action": "Confirm whether the culvert is required; add it to Schedule B (and 7.7 summary) or delete it from the estimate.",
+   "confidence": "High",
+   "obs_id": "OBS-013",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A culvert is in the cost estimate but not in Schedule B (or at a different chainage).",
+   "where": [
+    "Cost Estimate, Sheet 'Culvert' row 126  ->  172+420 1x2",
+    "Schedule B, page 44, Para 7.7 summary  ->  92 box culverts"
+   ],
+   "why": "You may be paying for a structure that is not in the contract scope, or missing one that is.",
+   "check": "Search for the chainage in Schedule B paras 7.2.2, 7.2.5, 7.2.8 and in the estimate sheet 'Culvert'.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "TCS-04",
+   "title": "TCS-8B: drawing title is inconsistent with drawing dimensions / schedule",
+   "severity": "Major",
+   "category": "Drawing consistency",
+   "finding": "On the TCS-8B drawing the title says 5.5 m slip road but no 5500 mm dimension appears on the drawing (dimensions present: 7000, 7500) - the TCS schedule also gives 5.50 m, so the drawn dimension is the odd one out.",
+   "evidence": [
+    {
+     "doc": "TCS Drawings",
+     "file": "NH_753B_TCS_-02-09-2026.pdf",
+     "page": 11,
+     "ref": "TCS-8B title",
+     "value": "FOUR LANE VUP APPROACH WITH FULL HEIGHT RE WALL WITH 5.5 M WIDE SLIP ROAD ON BOTH SIDE 1) THE EFFECTIVE CBR OF"
+    }
+   ],
+   "requirement": "Drawings, schedule and quantities must carry the same widths (Schedule B para 2.8 / 2.9 widths of service and slip roads).",
+   "action": "Confirm the intended width; correct the title, the dimension or the schedule so all agree, and check the quantities derived from it.",
+   "confidence": "High",
+   "obs_id": "OBS-014",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "On a drawing, the width written in the title is not the width actually drawn (or not the width in the schedule).",
+   "where": [
+    "TCS Drawings, page 11, TCS-8B title  ->  FOUR LANE VUP APPROACH WITH FULL HEIGHT RE WALL WITH 5.5 M WIDE SLIP ROAD ON BOTH SIDE 1) THE EFFECTIVE CBR OF"
+   ],
+   "why": "Contractors build from the dimensions - a wrong width changes land, quantity and cost.",
+   "check": "Open the drawing page shown and compare the title text with the dimension lines on the drawing.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "TCS-04",
+   "title": "TCS-13A: drawing title is inconsistent with drawing dimensions / schedule",
+   "severity": "Major",
+   "category": "Drawing consistency",
+   "finding": "On the TCS-13A drawing the title says 7.5 m slip road but no 7500 mm dimension appears on the drawing (dimensions present: 7000, 10000) - the TCS schedule also gives 7.50 m, so the drawn dimension is the odd one out.",
+   "evidence": [
+    {
+     "doc": "TCS Drawings",
+     "file": "NH_753B_TCS_-02-09-2026.pdf",
+     "page": 19,
+     "ref": "TCS-13A title",
+     "value": "2-LANE FLYOVER WITH 7.5 M. SLIP ROAD ON R.H.S & 2 LANE AT GRADE CARRIAGEWAY ON L.H.S"
+    }
+   ],
+   "requirement": "Drawings, schedule and quantities must carry the same widths (Schedule B para 2.8 / 2.9 widths of service and slip roads).",
+   "action": "Confirm the intended width; correct the title, the dimension or the schedule so all agree, and check the quantities derived from it.",
+   "confidence": "High",
+   "obs_id": "OBS-015",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "On a drawing, the width written in the title is not the width actually drawn (or not the width in the schedule).",
+   "where": [
+    "TCS Drawings, page 19, TCS-13A title  ->  2-LANE FLYOVER WITH 7.5 M. SLIP ROAD ON R.H.S & 2 LANE AT GRADE CARRIAGEWAY ON L.H.S"
+   ],
+   "why": "Contractors build from the dimensions - a wrong width changes land, quantity and cost.",
+   "check": "Open the drawing page shown and compare the title text with the dimension lines on the drawing.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "TCS-04",
+   "title": "TCS-13B: drawing title is inconsistent with drawing dimensions / schedule",
+   "severity": "Major",
+   "category": "Drawing consistency",
+   "finding": "On the TCS-13B drawing the title says 7.5 m slip road but no 7500 mm dimension appears on the drawing (dimensions present: 5500, 7000, 10000); the title says 7.5 m but the TCS schedule describes 5.50 m; the title puts both the slip road and the at-grade carriageway on the R.H.S.",
+   "evidence": [
+    {
+     "doc": "TCS Drawings",
+     "file": "NH_753B_TCS_-02-09-2026.pdf",
+     "page": 20,
+     "ref": "TCS-13B title",
+     "value": "2-LANE FLYOVER WITH 7.5 M. SLIP ROAD ON R.H.S & 2 LANE AT GRADE CARRIAGEWAY ON R.H.S"
+    },
+    {
+     "doc": "TCS Schedule",
+     "file": "TCS_Schedule_NH-753B__02-09-2026_.pdf",
+     "page": 1,
+     "ref": "TCS-13B description",
+     "value": "Two-Lane Flyover with 5.50m Slip Road on LHS and Two-Lane at Grade Carriageway on RHS"
+    }
+   ],
+   "requirement": "Drawings, schedule and quantities must carry the same widths (Schedule B para 2.8 / 2.9 widths of service and slip roads).",
+   "action": "Confirm the intended width; correct the title, the dimension or the schedule so all agree, and check the quantities derived from it.",
+   "confidence": "High",
+   "obs_id": "OBS-016",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "On a drawing, the width written in the title is not the width actually drawn (or not the width in the schedule).",
+   "where": [
+    "TCS Drawings, page 20, TCS-13B title  ->  2-LANE FLYOVER WITH 7.5 M. SLIP ROAD ON R.H.S & 2 LANE AT GRADE CARRIAGEWAY ON R.H.S",
+    "TCS Schedule, page 1, TCS-13B description  ->  Two-Lane Flyover with 5.50m Slip Road on LHS and Two-Lane at Grade Carriageway on RHS"
+   ],
+   "why": "Contractors build from the dimensions - a wrong width changes land, quantity and cost.",
+   "check": "Open the drawing page shown and compare the title text with the dimension lines on the drawing.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "TCS-05",
+   "title": "Bituminous concrete (BC) thickness is below the minimum crust in Schedule B",
+   "severity": "Major",
+   "category": "Compliance",
+   "finding": "Schedule B para 5.3.1 prescribes a minimum BC thickness of 50 mm for the flexible main carriageway, but 17 of the 19 TCS drawings (and the pavement design report and the estimate) adopt 40 mm.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 25,
+     "ref": "Para 5.3.1 minimum crust, BC",
+     "value": "50 mm"
+    },
+    {
+     "doc": "TCS Drawings",
+     "file": "NH_753B_TCS_-02-09-2026.pdf",
+     "page": 2,
+     "ref": "TCS-1 crust legend",
+     "value": "40 mm BC"
+    },
+    {
+     "doc": "TCS Drawings",
+     "file": "NH_753B_TCS_-02-09-2026.pdf",
+     "page": null,
+     "ref": "Same 40 mm BC on drawings",
+     "value": "TCS-1, TCS-2, TCS-3, TCS-4, TCS-5, TCS-6, TCS-7A, TCS-7B, TCS-8A, TCS-8B, TCS-8C, TCS-9A, TCS-9B, TCS-10, TCS-11A, TCS-11B, TCS-12"
+    },
+    {
+     "doc": "Pavement Design Report",
+     "file": "NH_753B_-_Pavement_Design_Report.pdf",
+     "page": 37,
+     "ref": "Crust composition (IITPAVE)",
+     "value": "BC 40 mm"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Lane Configuration' row 9",
+     "value": "BC 40 mm"
+    }
+   ],
+   "requirement": "Schedule B para 5.3.1 (minimum crust thickness - flexible).",
+   "action": "Either increase BC to 50 mm in drawings and estimate, or obtain an authority-approved deviation recorded in Schedule D; ensure the pavement design report is consistent.",
+   "confidence": "High",
+   "obs_id": "OBS-017",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A pavement layer thickness on the drawings is thinner than the minimum written in Schedule B.",
+   "where": [
+    "Schedule B, page 25, Para 5.3.1 minimum crust, BC  ->  50 mm",
+    "TCS Drawings, page 2, TCS-1 crust legend  ->  40 mm BC",
+    "TCS Drawings, Same 40 mm BC on drawings  ->  TCS-1, TCS-2, TCS-3, TCS-4, TCS-5, TCS-6, TCS-7A, TCS-7B, TCS-8A, TCS-8B, TCS-8C, TCS-9A, TCS-9B, TCS-10, TCS-11A, TCS-11B, TCS-12",
+    "Pavement Design Report, page 37, Crust composition (IITPAVE)  ->  BC 40 mm",
+    "Cost Estimate, Sheet 'Lane Configuration' row 9  ->  BC 40 mm"
+   ],
+   "why": "Schedule B is the contract minimum - thinner layers would not comply.",
+   "check": "Compare the layer thickness on the drawing page shown with the table in Schedule B para 5.3.1.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "TCS-05",
+   "title": "GSB under rigid (PQC 300 mm) main carriageway is below the minimum in Schedule B",
+   "severity": "Major",
+   "category": "Compliance",
+   "finding": "Schedule B para 5.3.1 requires GSB of 300 mm below the 300 mm PQC / 150 mm DLC section; the TCS-13 drawings show 200 mm GSB.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 25,
+     "ref": "Para 5.3.1 rigid crust, GSB",
+     "value": "300 mm"
+    },
+    {
+     "doc": "TCS Drawings",
+     "file": "NH_753B_TCS_-02-09-2026.pdf",
+     "page": 19,
+     "ref": "TCS-13A crust legend",
+     "value": "200 mm GSB with 300 mm PQC"
+    },
+    {
+     "doc": "TCS Drawings",
+     "file": "NH_753B_TCS_-02-09-2026.pdf",
+     "page": 20,
+     "ref": "TCS-13B crust legend",
+     "value": "200 mm GSB with 300 mm PQC"
+    }
+   ],
+   "requirement": "Schedule B para 5.3.1 (minimum crust thickness - rigid).",
+   "action": "Revise the rigid crust to 300 mm GSB or record an approved deviation.",
+   "confidence": "High",
+   "obs_id": "OBS-018",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A pavement layer thickness on the drawings is thinner than the minimum written in Schedule B.",
+   "where": [
+    "Schedule B, page 25, Para 5.3.1 rigid crust, GSB  ->  300 mm",
+    "TCS Drawings, page 19, TCS-13A crust legend  ->  200 mm GSB with 300 mm PQC",
+    "TCS Drawings, page 20, TCS-13B crust legend  ->  200 mm GSB with 300 mm PQC"
+   ],
+   "why": "Schedule B is the contract minimum - thinner layers would not comply.",
+   "check": "Compare the layer thickness on the drawing page shown with the table in Schedule B para 5.3.1.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "TCS-06",
+   "title": "Rigid stretch for TCS-13A starts at a different chainage than the TCS schedule",
+   "severity": "Major",
+   "category": "Cross-document",
+   "finding": "Schedule B para 5.4 (row 12) provides rigid pavement from 148+250 to 149+560 as TCS-13A, whereas the TCS schedule applies TCS-13A only from 148+500 to 149+560; the length 148+250-148+500 (250 m) is covered by other TCS types.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 26,
+     "ref": "Para 5.4, Sr. 12",
+     "value": "148+250-149+560 Rigid TCS-13A"
+    },
+    {
+     "doc": "TCS Schedule",
+     "file": "TCS_Schedule_NH-753B__02-09-2026_.pdf",
+     "page": 3,
+     "ref": "TCS-13A rows",
+     "value": "148+500-149+560"
+    }
+   ],
+   "requirement": "Pavement type must be specified consistently with the TCS applied at each chainage.",
+   "action": "Align the rigid-pavement limits in Schedule B with the TCS schedule (or extend TCS-13A).",
+   "confidence": "High",
+   "obs_id": "OBS-019",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "The stretch given for rigid (concrete) pavement in Schedule B starts or ends at a different chainage than in the TCS schedule.",
+   "where": [
+    "Schedule B, page 26, Para 5.4, Sr. 12  ->  148+250-149+560 Rigid TCS-13A",
+    "TCS Schedule, page 3, TCS-13A rows  ->  148+500-149+560"
+   ],
+   "why": "The pavement type must be the same in every document for the same stretch.",
+   "check": "Compare the chainages in Schedule B para 5.4 with the TCS schedule rows for the same TCS.",
+   "meaning": "Likely to cause a real problem or change quantities/cost. Should be fixed."
+  },
+  {
+   "rule_id": "ARITH-01",
+   "title": "Design-speed deviation table: stated total does not equal sum of rows",
+   "severity": "Minor",
+   "category": "Arithmetic",
+   "finding": "Schedule D Annex-II states a total length of 24,760 m for the 80 km/h sections, but the 14 listed rows add up to 24,756 m (difference +4 m).",
+   "evidence": [
+    {
+     "doc": "Schedule D",
+     "file": "Schedule_D__NH-753B_.pdf",
+     "page": 11,
+     "ref": "Annex-II, 'Total Length (m)'",
+     "value": "24,760 m (stated)"
+    },
+    {
+     "doc": "Schedule D",
+     "file": "Schedule_D__NH-753B_.pdf",
+     "page": 11,
+     "ref": "Annex-II rows 1-14",
+     "value": "24,756 m (computed)"
+    }
+   ],
+   "requirement": "Schedule D, Annex-II (internal arithmetic).",
+   "action": "Correct the total to the sum of the rows, or correct the row(s) that cause the difference.",
+   "confidence": "High",
+   "obs_id": "OBS-020",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A total written in the document is not equal to the sum of the numbers above it.",
+   "where": [
+    "Schedule D, page 11, Annex-II, 'Total Length (m)'  ->  24,760 m (stated)",
+    "Schedule D, page 11, Annex-II rows 1-14  ->  24,756 m (computed)"
+   ],
+   "why": "Wrong totals mislead the reader and can carry into quantities or contract limits.",
+   "check": "Open the document at the page shown, add up the rows with a calculator, and compare with the total printed there.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "ARITH-01",
+   "title": "Plantation table: stated total number of trees differs from sum of rows",
+   "severity": "Minor",
+   "category": "Arithmetic",
+   "finding": "Schedule C para 11 states total number of trees = 4,051; rows add up to 4,050.",
+   "evidence": [
+    {
+     "doc": "Schedule C",
+     "file": "Schedule_C__NH-753B_.pdf",
+     "page": 23,
+     "ref": "Para 11 total row",
+     "value": "4,051"
+    }
+   ],
+   "requirement": "Internal arithmetic.",
+   "action": "Correct total.",
+   "confidence": "High",
+   "obs_id": "OBS-021",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A total written in the document is not equal to the sum of the numbers above it.",
+   "where": [
+    "Schedule C, page 23, Para 11 total row  ->  4,051"
+   ],
+   "why": "Wrong totals mislead the reader and can carry into quantities or contract limits.",
+   "check": "Open the document at the page shown, add up the rows with a calculator, and compare with the total printed there.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "COUNT-01",
+   "title": "Schedule A: declared number of minor bridges differs from the list",
+   "severity": "Minor",
+   "category": "Consistency",
+   "finding": "Para 10 declares 20 minor bridges but 21 are listed in the table (Annex-I para 8 (Minor Bridges)).",
+   "evidence": [
+    {
+     "doc": "Schedule A",
+     "file": "Schedule_A__NH-753B_.pdf",
+     "page": 10,
+     "ref": "Annex-I para 10 total",
+     "value": "20"
+    },
+    {
+     "doc": "Schedule A",
+     "file": "Schedule_A__NH-753B_.pdf",
+     "page": 7,
+     "ref": "Annex-I para 8 (Minor Bridges)",
+     "value": "21 rows"
+    }
+   ],
+   "requirement": "Schedule A: total number of structures must equal the structures listed.",
+   "action": "Reconcile the total with the table; if one structure is intentionally excluded (e.g. counted under another head), say so in a remark.",
+   "confidence": "High",
+   "obs_id": "OBS-022",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "The number of structures written in a summary is different from the number actually listed in the table.",
+   "where": [
+    "Schedule A, page 10, Annex-I para 10 total  ->  20",
+    "Schedule A, page 7, Annex-I para 8 (Minor Bridges)  ->  21 rows"
+   ],
+   "why": "The contract total and the real list should agree, otherwise one of them is wrong.",
+   "check": "Count the rows in the table shown and compare with the total stated in the summary.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "FAC-02",
+   "title": "Bus shelter quantity in the estimate differs from Schedule C",
+   "severity": "Minor",
+   "category": "Cross-document",
+   "finding": "Schedule C para 6 lists 21 bus-shelter locations and 7 bus bays; the estimate has 20 stand-alone shelters and 7 lay-bys 'with bus shelter' (i.e. 27 shelters if bays carry shelters).",
+   "evidence": [
+    {
+     "doc": "Schedule C",
+     "file": "Schedule_C__NH-753B_.pdf",
+     "page": 17,
+     "ref": "Para 6.1 table",
+     "value": "21 shelters"
+    },
+    {
+     "doc": "Schedule C",
+     "file": "Schedule_C__NH-753B_.pdf",
+     "page": 18,
+     "ref": "Para 6.1 note",
+     "value": "7 bus bays"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Abs-Bus Bay'",
+     "value": "20 shelters + 7 bays with shelter"
+    }
+   ],
+   "requirement": "Schedule C para 6 (bus shelters / bays) is the scope; estimate must match.",
+   "action": "Clarify whether bus bays include shelters and align the quantities.",
+   "confidence": "High",
+   "obs_id": "OBS-023",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "The number of bus shelters/bays in the cost estimate is different from Schedule C.",
+   "where": [
+    "Schedule C, page 17, Para 6.1 table  ->  21 shelters",
+    "Schedule C, page 18, Para 6.1 note  ->  7 bus bays",
+    "Cost Estimate, Sheet 'Abs-Bus Bay'  ->  20 shelters + 7 bays with shelter"
+   ],
+   "why": "The estimate should price exactly what Schedule C asks for.",
+   "check": "Count the shelters in Schedule C para 6.1 and compare with the estimate sheet 'Abs-Bus Bay'.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "REF-01",
+   "title": "MoRTH signage circular is cited with two different dates",
+   "severity": "Minor",
+   "category": "Reference consistency",
+   "finding": "MoRTH circular no. RT-25035/07/2023-RS(Part) (Computer No. 221534) on signage is dated 20-07-2023 and 24-12-2024: Schedule B p.45 says 24-12-2024; Schedule C p.5 says 20-07-2023; Schedule D p.2 says 24-12-2024. Schedule C (the odd one out) cites the 2023 date.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 45,
+     "ref": "Circular citation",
+     "value": "24-12-2024"
+    },
+    {
+     "doc": "Schedule C",
+     "file": "Schedule_C__NH-753B_.pdf",
+     "page": 5,
+     "ref": "Circular citation",
+     "value": "20-07-2023"
+    },
+    {
+     "doc": "Schedule D",
+     "file": "Schedule_D__NH-753B_.pdf",
+     "page": 2,
+     "ref": "Circular citation",
+     "value": "24-12-2024"
+    }
+   ],
+   "requirement": "Schedule D clause 2(c): circulars issued before six months of the bid due date apply - the date decides applicability.",
+   "action": "Correct the date in the Schedule that is wrong (check the Ministry's e-file record).",
+   "confidence": "High",
+   "obs_id": "OBS-024",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "The same Ministry circular is quoted with two different dates in different schedules.",
+   "where": [
+    "Schedule B, page 45, Circular citation  ->  24-12-2024",
+    "Schedule C, page 5, Circular citation  ->  20-07-2023",
+    "Schedule D, page 2, Circular citation  ->  24-12-2024"
+   ],
+   "why": "The date decides whether the circular applies to this project.",
+   "check": "Open each page shown and read the date written next to the circular number.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "REF-03",
+   "title": "Schedules disagree on whether an environmental clearance exists",
+   "severity": "Minor",
+   "category": "Reference consistency",
+   "finding": "Schedule A Annex-IV states that environmental clearance from MoEF&CC is not required (project length below 100 km), but Schedule C para 10 obliges the Concessionaire to follow the Environmental Management Plan 'in accordance with environmental clearance accorded by' MoEF&CC. No such clearance is mentioned elsewhere.",
+   "evidence": [
+    {
+     "doc": "Schedule A",
+     "file": "Schedule_A__NH-753B_.pdf",
+     "page": 15,
+     "ref": "Annex-IV",
+     "value": "EC not required"
+    },
+    {
+     "doc": "Schedule C",
+     "file": "Schedule_C__NH-753B_.pdf",
+     "page": 21,
+     "ref": "Para 10",
+     "value": "EMP per EC accorded by MoEF&CC"
+    }
+   ],
+   "requirement": "Schedule A para 1.6 and Annex-IV (statutory clearances).",
+   "action": "Re-word Schedule C para 10 so that it refers to the clearances that actually apply (forest / ESZ / EMP commitments).",
+   "confidence": "High",
+   "obs_id": "OBS-025",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "The statements about environmental/forest/eco-zone clearances do not agree with each other.",
+   "where": [
+    "Schedule A, page 15, Annex-IV  ->  EC not required",
+    "Schedule C, page 21, Para 10  ->  EMP per EC accorded by MoEF&CC"
+   ],
+   "why": "Clearances must be in place before work starts; the contract must name the right ones.",
+   "check": "Read Schedule A Annex-IV and Schedule C para 10 (and the DPR clearance table) side by side.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "REF-04",
+   "title": "Junction list out of order at 174+110",
+   "severity": "Minor",
+   "category": "Consistency",
+   "finding": "Junction no. 50 is at existing Ch 174+110 but follows no. 49 at 174+965; the project ends at 175+100, so the entry may be a typing error.",
+   "evidence": [
+    {
+     "doc": "Schedule A",
+     "file": "Schedule_A__NH-753B_.pdf",
+     "page": 4,
+     "ref": "Annex-I para C, Sr. 50",
+     "value": "174+110"
+    },
+    {
+     "doc": "Schedule A",
+     "file": "Schedule_A__NH-753B_.pdf",
+     "page": 4,
+     "ref": "Sr. 49",
+     "value": "174+965"
+    }
+   ],
+   "requirement": "Schedule A Annex-I list of connecting roads.",
+   "action": "Correct the chainage.",
+   "confidence": "High",
+   "obs_id": "OBS-026",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A small inconsistency in Schedule A (list order or the length quoted).",
+   "where": [
+    "Schedule A, page 4, Annex-I para C, Sr. 50  ->  174+110",
+    "Schedule A, page 4, Sr. 49  ->  174+965"
+   ],
+   "why": "Probably a typing error, but it should be corrected so the contract is clear.",
+   "check": "Open the page shown and look at the entry named.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "STR-01",
+   "title": "VUP at 137+585: chainage is not consistent across documents",
+   "severity": "Minor",
+   "category": "Cross-document",
+   "finding": "Schedule B para 2.9 locates the VUP at 137+585; the matching at-grade junction below the structure (para 3.2) is at 137+600, 15 m away.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 11,
+     "ref": "Para 2.9 VUP Sr. 4",
+     "value": "137+585"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 23,
+     "ref": "Para 3.2 Sr. 10",
+     "value": "137+600"
+    }
+   ],
+   "requirement": "Structure locations must be identical in all schedules and quantity estimates (they drive junction geometry, lighting and signage).",
+   "action": "Confirm the correct chainage against the plan & profile and correct the tables.",
+   "confidence": "High",
+   "obs_id": "OBS-027",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A structure (bridge/underpass/flyover) is at slightly different chainages in different places.",
+   "where": [
+    "Schedule B, page 11, Para 2.9 VUP Sr. 4  ->  137+585",
+    "Schedule B, page 23, Para 3.2 Sr. 10  ->  137+600"
+   ],
+   "why": "Junction layout, lighting and signs are planned around the structure location.",
+   "check": "Look up the structure in each place shown and compare its chainage.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "STR-01",
+   "title": "VUP at 162+950: chainage is not consistent across documents",
+   "severity": "Minor",
+   "category": "Cross-document",
+   "finding": "Schedule B para 2.9 locates the VUP at 162+950; the matching at-grade junction below the structure (para 3.2) is at 162+940, 10 m away.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 11,
+     "ref": "Para 2.9 VUP Sr. 6",
+     "value": "162+950"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 23,
+     "ref": "Para 3.2 Sr. 20",
+     "value": "162+940"
+    }
+   ],
+   "requirement": "Structure locations must be identical in all schedules and quantity estimates (they drive junction geometry, lighting and signage).",
+   "action": "Confirm the correct chainage against the plan & profile and correct the tables.",
+   "confidence": "High",
+   "obs_id": "OBS-028",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A structure (bridge/underpass/flyover) is at slightly different chainages in different places.",
+   "where": [
+    "Schedule B, page 11, Para 2.9 VUP Sr. 6  ->  162+950",
+    "Schedule B, page 23, Para 3.2 Sr. 20  ->  162+940"
+   ],
+   "why": "Junction layout, lighting and signs are planned around the structure location.",
+   "check": "Look up the structure in each place shown and compare its chainage.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "STR-01",
+   "title": "LVUP at 126+080: chainage is not consistent across documents",
+   "severity": "Minor",
+   "category": "Cross-document",
+   "finding": "Schedule B para 2.9 locates the LVUP at 126+080; the matching at-grade junction below the structure (para 3.2) is at 126+070, 10 m away; the estimate places it at 126+070, 10 m away.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 12,
+     "ref": "Para 2.9 LVUP Sr. 2",
+     "value": "126+080"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 23,
+     "ref": "Para 3.2 Sr. 3",
+     "value": "126+070"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Grade Separator' row 14",
+     "value": "126+070"
+    }
+   ],
+   "requirement": "Structure locations must be identical in all schedules and quantity estimates (they drive junction geometry, lighting and signage).",
+   "action": "Confirm the correct chainage against the plan & profile and correct the tables.",
+   "confidence": "High",
+   "obs_id": "OBS-029",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A structure (bridge/underpass/flyover) is at slightly different chainages in different places.",
+   "where": [
+    "Schedule B, page 12, Para 2.9 LVUP Sr. 2  ->  126+080",
+    "Schedule B, page 23, Para 3.2 Sr. 3  ->  126+070",
+    "Cost Estimate, Sheet 'Grade Separator' row 14  ->  126+070"
+   ],
+   "why": "Junction layout, lighting and signs are planned around the structure location.",
+   "check": "Look up the structure in each place shown and compare its chainage.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "STR-01",
+   "title": "LVUP at 140+310: chainage is not consistent across documents",
+   "severity": "Minor",
+   "category": "Cross-document",
+   "finding": "Schedule B para 2.9 locates the LVUP at 140+310; the estimate places it at 140+300, 10 m away.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 12,
+     "ref": "Para 2.9 LVUP Sr. 6",
+     "value": "140+310"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Grade Separator' row 18",
+     "value": "140+300"
+    }
+   ],
+   "requirement": "Structure locations must be identical in all schedules and quantity estimates (they drive junction geometry, lighting and signage).",
+   "action": "Confirm the correct chainage against the plan & profile and correct the tables.",
+   "confidence": "High",
+   "obs_id": "OBS-030",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A structure (bridge/underpass/flyover) is at slightly different chainages in different places.",
+   "where": [
+    "Schedule B, page 12, Para 2.9 LVUP Sr. 6  ->  140+310",
+    "Cost Estimate, Sheet 'Grade Separator' row 18  ->  140+300"
+   ],
+   "why": "Junction layout, lighting and signs are planned around the structure location.",
+   "check": "Look up the structure in each place shown and compare its chainage.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "STR-01",
+   "title": "LVUP at 164+900: chainage is not consistent across documents",
+   "severity": "Minor",
+   "category": "Cross-document",
+   "finding": "Schedule B para 2.9 locates the LVUP at 164+900; the estimate places it at 164+880, 20 m away.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 12,
+     "ref": "Para 2.9 LVUP Sr. 11",
+     "value": "164+900"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Grade Separator' row 23",
+     "value": "164+880"
+    }
+   ],
+   "requirement": "Structure locations must be identical in all schedules and quantity estimates (they drive junction geometry, lighting and signage).",
+   "action": "Confirm the correct chainage against the plan & profile and correct the tables.",
+   "confidence": "High",
+   "obs_id": "OBS-031",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A structure (bridge/underpass/flyover) is at slightly different chainages in different places.",
+   "where": [
+    "Schedule B, page 12, Para 2.9 LVUP Sr. 11  ->  164+900",
+    "Cost Estimate, Sheet 'Grade Separator' row 23  ->  164+880"
+   ],
+   "why": "Junction layout, lighting and signs are planned around the structure location.",
+   "check": "Look up the structure in each place shown and compare its chainage.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "STR-01",
+   "title": "LVUP at 172+480: chainage is not consistent across documents",
+   "severity": "Minor",
+   "category": "Cross-document",
+   "finding": "Schedule B para 2.9 locates the LVUP at 172+480; no at-grade junction below this structure is listed in para 3.2 (nearest is 172+900).",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 12,
+     "ref": "Para 2.9 LVUP Sr. 12",
+     "value": "172+480"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 23,
+     "ref": "Para 3.2 Sr. 23",
+     "value": "172+900"
+    }
+   ],
+   "requirement": "Structure locations must be identical in all schedules and quantity estimates (they drive junction geometry, lighting and signage).",
+   "action": "Confirm the correct chainage against the plan & profile and correct the tables.",
+   "confidence": "High",
+   "obs_id": "OBS-032",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A structure (bridge/underpass/flyover) is at slightly different chainages in different places.",
+   "where": [
+    "Schedule B, page 12, Para 2.9 LVUP Sr. 12  ->  172+480",
+    "Schedule B, page 23, Para 3.2 Sr. 23  ->  172+900"
+   ],
+   "why": "Junction layout, lighting and signs are planned around the structure location.",
+   "check": "Look up the structure in each place shown and compare its chainage.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "STR-01",
+   "title": "PUP at 127+560: width differs between Schedule B and the estimate",
+   "severity": "Minor",
+   "category": "Cross-document",
+   "finding": "Schedule B para 2.9.5 gives 30.00 m; the estimate uses 21.61 m.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 13,
+     "ref": "Para 2.9.5 Sr. 3",
+     "value": "30.00 m"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Grade Separator' row 27",
+     "value": "21.61 m"
+    }
+   ],
+   "requirement": "Quantities must follow the widths in Schedule B.",
+   "action": "Align width and re-compute quantity.",
+   "confidence": "High",
+   "obs_id": "OBS-033",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A structure (bridge/underpass/flyover) is at slightly different chainages in different places.",
+   "where": [
+    "Schedule B, page 13, Para 2.9.5 Sr. 3  ->  30.00 m",
+    "Cost Estimate, Sheet 'Grade Separator' row 27  ->  21.61 m"
+   ],
+   "why": "Junction layout, lighting and signs are planned around the structure location.",
+   "check": "Look up the structure in each place shown and compare its chainage.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "STR-01",
+   "title": "PUP at 147+170: width differs between Schedule B and the estimate",
+   "severity": "Minor",
+   "category": "Cross-document",
+   "finding": "Schedule B para 2.9.5 gives 22.50 m; the estimate uses 21.61 m.",
+   "evidence": [
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 13,
+     "ref": "Para 2.9.5 Sr. 7",
+     "value": "22.50 m"
+    },
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Grade Separator' row 31",
+     "value": "21.61 m"
+    }
+   ],
+   "requirement": "Quantities must follow the widths in Schedule B.",
+   "action": "Align width and re-compute quantity.",
+   "confidence": "High",
+   "obs_id": "OBS-034",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A structure (bridge/underpass/flyover) is at slightly different chainages in different places.",
+   "where": [
+    "Schedule B, page 13, Para 2.9.5 Sr. 7  ->  22.50 m",
+    "Cost Estimate, Sheet 'Grade Separator' row 31  ->  21.61 m"
+   ],
+   "why": "Junction layout, lighting and signs are planned around the structure location.",
+   "check": "Look up the structure in each place shown and compare its chainage.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "STR-03",
+   "title": "Box culvert chainage differs by 5 m between estimate and Schedule B",
+   "severity": "Minor",
+   "category": "Cross-document",
+   "finding": "Estimate has 125+265; Schedule B has 125+270 for the same 1x6 m culvert.",
+   "evidence": [
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Culvert' row 42",
+     "value": "125+265"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": null,
+     "ref": "Paras 7.2.5/7.2.8",
+     "value": "125+270"
+    }
+   ],
+   "requirement": "Locations must agree across documents.",
+   "action": "Correct the chainage.",
+   "confidence": "High",
+   "obs_id": "OBS-035",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A culvert is in the cost estimate but not in Schedule B (or at a different chainage).",
+   "where": [
+    "Cost Estimate, Sheet 'Culvert' row 42  ->  125+265",
+    "Schedule B, Paras 7.2.5/7.2.8  ->  125+270"
+   ],
+   "why": "You may be paying for a structure that is not in the contract scope, or missing one that is.",
+   "check": "Search for the chainage in Schedule B paras 7.2.2, 7.2.5, 7.2.8 and in the estimate sheet 'Culvert'.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "STR-03",
+   "title": "Box culvert chainage differs by 20 m between estimate and Schedule B",
+   "severity": "Minor",
+   "category": "Cross-document",
+   "finding": "Estimate has 137+460; Schedule B has 137+480 for the same 1x3 m culvert.",
+   "evidence": [
+    {
+     "doc": "Cost Estimate",
+     "file": "Cost_Estimate_-_Road_works__R4___15_09_2026_.xlsx",
+     "page": null,
+     "ref": "Sheet 'Culvert' row 63",
+     "value": "137+460"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": null,
+     "ref": "Paras 7.2.5/7.2.8",
+     "value": "137+480"
+    }
+   ],
+   "requirement": "Locations must agree across documents.",
+   "action": "Correct the chainage.",
+   "confidence": "High",
+   "obs_id": "OBS-036",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A culvert is in the cost estimate but not in Schedule B (or at a different chainage).",
+   "where": [
+    "Cost Estimate, Sheet 'Culvert' row 63  ->  137+460",
+    "Schedule B, Paras 7.2.5/7.2.8  ->  137+480"
+   ],
+   "why": "You may be paying for a structure that is not in the contract scope, or missing one that is.",
+   "check": "Search for the chainage in Schedule B paras 7.2.2, 7.2.5, 7.2.8 and in the estimate sheet 'Culvert'.",
+   "meaning": "A small mistake that is easy to correct."
+  },
+  {
+   "rule_id": "GEO-01",
+   "title": "Reduced design speed applies to a large share of the project, not 'a few sections'",
+   "severity": "Advisory",
+   "category": "Consistency",
+   "finding": "Schedule D para 2(i) says design speed is restricted to 80 km/h 'in few sections', whereas Annex-II restricts 24,756 m, i.e. 44% of the 56.23 km project, and Schedule B para 2.2 describes 100 km/h as the design speed.",
+   "evidence": [
+    {
+     "doc": "Schedule D",
+     "file": "Schedule_D__NH-753B_.pdf",
+     "page": 11,
+     "ref": "Para 2(i) vs Annex-II",
+     "value": "24,756 m of 56,230 m"
+    }
+   ],
+   "requirement": "Schedule D deviation from the Manual must be justified and clearly stated.",
+   "action": "Reword para 2(i) / justify the extent of the deviation.",
+   "confidence": "Medium",
+   "obs_id": "OBS-037",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "The stretches designed for 80 km/h in the alignment report are not the same as the stretches listed in Schedule D.",
+   "where": [
+    "Schedule D, page 11, Para 2(i) vs Annex-II  ->  24,756 m of 56,230 m"
+   ],
+   "why": "Design speed controls curve radius and sight distance; the contract follows Schedule D.",
+   "check": "Compare the 80 km/h chainages in Schedule D Annex-II with the 'HCR' sheet of the curve report.",
+   "meaning": "Not necessarily an error - ask the consultant to clarify."
+  },
+  {
+   "rule_id": "REF-04",
+   "title": "Project length quoted inconsistently in Schedule A",
+   "severity": "Advisory",
+   "category": "Consistency",
+   "finding": "Annex-I describes the project as 56.355 km (existing chainage 118+745 to 175+100) whereas Annex-IV refers to the expansion of '56.23 km existing National Highway' (the design length, Ch 116+670-172+900). Using one figure with its chainage basis avoids ambiguity in the environmental threshold argument (less than 100 km).",
+   "evidence": [
+    {
+     "doc": "Schedule A",
+     "file": "Schedule_A__NH-753B_.pdf",
+     "page": 2,
+     "ref": "Annex-I para A",
+     "value": "56.355 km"
+    },
+    {
+     "doc": "Schedule A",
+     "file": "Schedule_A__NH-753B_.pdf",
+     "page": 15,
+     "ref": "Annex-IV",
+     "value": "56.23 km"
+    }
+   ],
+   "requirement": "Schedule A Annex-I / Annex-IV.",
+   "action": "State the existing-chainage and design-chainage lengths separately.",
+   "confidence": "Medium",
+   "obs_id": "OBS-038",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "A small inconsistency in Schedule A (list order or the length quoted).",
+   "where": [
+    "Schedule A, page 2, Annex-I para A  ->  56.355 km",
+    "Schedule A, page 15, Annex-IV  ->  56.23 km"
+   ],
+   "why": "Probably a typing error, but it should be corrected so the contract is clear.",
+   "check": "Open the page shown and look at the entry named.",
+   "meaning": "Not necessarily an error - ask the consultant to clarify."
+  },
+  {
+   "rule_id": "REF-05",
+   "title": "Schedule C combines an MLFF tolling concept with conventional toll-lane provisions",
+   "severity": "Advisory",
+   "category": "Consistency",
+   "finding": "Schedule C para 2.1 says an MLFF (barrier-free) toll system shall be implemented and leaves the lane-configuration table blank, but the sub-item table still provides 4 toll lanes, a toll-booth complex, point-of-sale machines and weigh bridges, and Schedule D Annex-III describes MLFF only generically.",
+   "evidence": [
+    {
+     "doc": "Schedule C",
+     "file": "Schedule_C__NH-753B_.pdf",
+     "page": 3,
+     "ref": "Para 2.1 toll plaza table",
+     "value": "MLFF toll system shall be implemented"
+    },
+    {
+     "doc": "Schedule C",
+     "file": "Schedule_C__NH-753B_.pdf",
+     "page": 3,
+     "ref": "Para 2.1 sub-items, item 1",
+     "value": "No. of toll lanes = 4"
+    }
+   ],
+   "requirement": "Schedule C para 2.1 and Schedule D Annex-III (toll collection system).",
+   "action": "Clarify whether physical toll lanes and booths are required in addition to MLFF gantries, and fill in the lane table accordingly.",
+   "confidence": "Medium",
+   "obs_id": "OBS-039",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "Schedule C asks for an electronic (barrier-free) toll system but also lists normal toll lanes and booths.",
+   "where": [
+    "Schedule C, page 3, Para 2.1 toll plaza table  ->  MLFF toll system shall be implemented",
+    "Schedule C, page 3, Para 2.1 sub-items, item 1  ->  No. of toll lanes = 4"
+   ],
+   "why": "It is unclear what the contractor must actually build.",
+   "check": "Read Schedule C para 2.1 and Schedule D Annex-III together.",
+   "meaning": "Not necessarily an error - ask the consultant to clarify."
+  },
+  {
+   "rule_id": "SIGN-02",
+   "title": "Hectometre marker quantity looks low for the project length",
+   "severity": "Advisory",
+   "category": "Quantity sanity check",
+   "finding": "Schedule C para 3.1 provides 320 hectometre markers; with 56 km of project length and markers at every 100 m on both sides (9 per km per side) about 1008 would be expected (32%). The kilometre-marker count (112) is consistent with two sides, so the hectometre spacing assumed should be confirmed.",
+   "evidence": [
+    {
+     "doc": "Schedule C",
+     "file": "Schedule_C__NH-753B_.pdf",
+     "page": 5,
+     "ref": "Para 3.1 item 2",
+     "value": "320"
+    },
+    {
+     "doc": "Schedule C",
+     "file": "Schedule_C__NH-753B_.pdf",
+     "page": 5,
+     "ref": "Para 3.1 item 1",
+     "value": "112"
+    }
+   ],
+   "requirement": "Schedule C para 3.1 / IRC:SP:84 (marker provision for the entire project highway).",
+   "action": "Confirm the intended hectometre spacing and quantity.",
+   "confidence": "Medium",
+   "obs_id": "OBS-040",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "The number of hectometre markers looks too low for the length of the road.",
+   "where": [
+    "Schedule C, page 5, Para 3.1 item 2  ->  320",
+    "Schedule C, page 5, Para 3.1 item 1  ->  112"
+   ],
+   "why": "Fewer markers than needed would leave the road under-marked. This is a sanity check - confirm the spacing.",
+   "check": "Compare the number in Schedule C para 3.1 with the road length divided by the marker spacing.",
+   "meaning": "Not necessarily an error - ask the consultant to clarify."
+  },
+  {
+   "rule_id": "STR-04",
+   "title": "Existing Karjan major bridge: Schedule B states neither reconstruction nor retention",
+   "severity": "Advisory",
+   "category": "Completeness",
+   "finding": "Schedule A (para 4) lists one existing major bridge (Karjan river, existing Ch 162+840, 3 spans 23.774 + 32.918 + 23.774 m, well foundation). Schedule B lists major bridges only as 'Additional New Bridges' (para 7.3.2) - including 160+670 (3 x 30 m), which lies at about the same location after the ~2.1 km existing-to-design chainage shift - and shows no entry for major-bridge reconstruction (para 7.3.1) or retention (para 7.3.4).",
+   "evidence": [
+    {
+     "doc": "Schedule A",
+     "file": "Schedule_A__NH-753B_.pdf",
+     "page": 6,
+     "ref": "Para 4 Major Bridges",
+     "value": "Karjan, Ch 162+840, 80.466 m"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 41,
+     "ref": "Para 7.3.2 Additional New Bridges, Sr. 5",
+     "value": "160+670, 3 x 30 m"
+    },
+    {
+     "doc": "Schedule B",
+     "file": "Schedule_B__NH-753B_.pdf",
+     "page": 43,
+     "ref": "Para 7.3.4 retained structures",
+     "value": "no entry"
+    }
+   ],
+   "requirement": "Scope of work for every existing structure must be stated (reconstruct / widen / retain / demolish).",
+   "action": "State whether the existing Karjan bridge is demolished and replaced by the new bridge at 160+670, or retained and widened; align with the GAD.",
+   "confidence": "Medium",
+   "obs_id": "OBS-041",
+   "flag": "MACHINE-GENERATED - FOR OFFICER REVIEW",
+   "headline": "An existing major bridge is not said to be rebuilt, kept or removed anywhere in Schedule B.",
+   "where": [
+    "Schedule A, page 6, Para 4 Major Bridges  ->  Karjan, Ch 162+840, 80.466 m",
+    "Schedule B, page 41, Para 7.3.2 Additional New Bridges, Sr. 5  ->  160+670, 3 x 30 m",
+    "Schedule B, page 43, Para 7.3.4 retained structures  ->  no entry"
+   ],
+   "why": "Every existing structure needs a clear instruction in the scope.",
+   "check": "Read Schedule B para 7.3 and see whether the existing bridge named in Schedule A is mentioned.",
+   "meaning": "Not necessarily an error - ask the consultant to clarify."
+  }
+ ],
+ "checks": [
+  {
+   "rule": "ARITH-02",
+   "description": "Schedule A: Land-use table (Annex-I, para 2)",
+   "checked": 50,
+   "passed": 50
+  },
+  {
+   "rule": "ARITH-02",
+   "description": "Schedule A: Existing ROW table (Annexure-II)",
+   "checked": 33,
+   "passed": 33
+  },
+  {
+   "rule": "ARITH-02",
+   "description": "Schedule A: Existing carriageway table (Annex-I, para 3)",
+   "checked": 6,
+   "passed": 6
+  },
+  {
+   "rule": "ARITH-02",
+   "description": "Schedule C: Landscaping / tree plantation table (para 11)",
+   "checked": 69,
+   "passed": 69
+  },
+  {
+   "rule": "ARITH-02",
+   "description": "Schedule D: Annex-II design-speed deviation table",
+   "checked": 14,
+   "passed": 14
+  },
+  {
+   "rule": "ARITH-02",
+   "description": "TCS Schedule: TCS schedule",
+   "checked": 126,
+   "passed": 126
+  },
+  {
+   "rule": "ARITH-02",
+   "description": "Schedule B: Para 2.10 TCS table",
+   "checked": 126,
+   "passed": 126
+  },
+  {
+   "rule": "ARITH-03",
+   "description": "Schedule A: Land-use table (Annex-I, para 2) is contiguous",
+   "checked": 49,
+   "passed": 49
+  },
+  {
+   "rule": "ARITH-03",
+   "description": "TCS Schedule: TCS schedule is contiguous",
+   "checked": 125,
+   "passed": 125
+  },
+  {
+   "rule": "ARITH-03",
+   "description": "Schedule B: Para 2.10 TCS table is contiguous",
+   "checked": 125,
+   "passed": 125
+  },
+  {
+   "rule": "ARITH-03",
+   "description": "Schedule A: land-use table is contiguous",
+   "checked": 49,
+   "passed": 49
+  },
+  {
+   "rule": "ARITH-01",
+   "description": "Schedule D Annex-II: total length of 80 km/h sections",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "ARITH-01",
+   "description": "Schedule C para 11: total plantation length",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "ARITH-01",
+   "description": "Schedule C para 11: total number of trees",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "ARITH-01",
+   "description": "Schedule A: carriageway table sums to 56,355 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "ARITH-01",
+   "description": "Schedule A: land-use table sums to 56,355 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "ARITH-01",
+   "description": "Schedule A: ROW table sums to 56,355 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "ARITH-01",
+   "description": "TCS schedule covers design chainage 116+670 to 172+900 (56,230 m)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule A: declared 'Minor Bridges' = rows listed",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule A: declared 'Box Culverts' = rows listed",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule A: declared 'Pipe Culverts' = rows listed",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule A: declared 'Canal Syphon' = rows listed",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule B para 7.7: 'VUP' = rows listed",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule B para 7.7: 'LVUP' = rows listed",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule B para 7.7: 'PUP' = rows listed",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule B para 7.7: 'Flyover' = rows listed",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule B para 7.7: 'Major Bridge' = rows listed",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule B para 7.7: 'Minor Bridge' = rows listed",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule B para 7.7: 'Box Culverts' = rows listed",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "COUNT-01",
+   "description": "Schedule B para 7.7: 'Pipe Culverts' = rows listed",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-01",
+   "description": "TCS schedule PDF rows identical to Schedule B para 2.10 table (chainage + TCS no.)",
+   "checked": 126,
+   "passed": 126
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-1: drawing 'TOTAL LENGTH' (OCR) = TCS-schedule total",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-1: OCR-validated drawing rows found in TCS schedule",
+   "checked": 24,
+   "passed": 24
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-2: drawing 'TOTAL LENGTH' (OCR) = TCS-schedule total",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-2: OCR-validated drawing rows found in TCS schedule",
+   "checked": 15,
+   "passed": 15
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-3: drawing 'TOTAL LENGTH' (OCR) = TCS-schedule total",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-3: OCR-validated drawing rows found in TCS schedule",
+   "checked": 4,
+   "passed": 4
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-4: drawing 'TOTAL LENGTH' (OCR) = TCS-schedule total",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-4: OCR-validated drawing rows found in TCS schedule",
+   "checked": 5,
+   "passed": 5
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-5: OCR-validated drawing rows found in TCS schedule",
+   "checked": 15,
+   "passed": 15
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-6: drawing 'TOTAL LENGTH' (OCR) = TCS-schedule total",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-6: OCR-validated drawing rows found in TCS schedule",
+   "checked": 7,
+   "passed": 7
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-7A: OCR-validated drawing rows found in TCS schedule",
+   "checked": 0,
+   "passed": 0
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-7B: OCR-validated drawing rows found in TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-8A: drawing 'TOTAL LENGTH' (OCR) = TCS-schedule total",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-8A: OCR-validated drawing rows found in TCS schedule",
+   "checked": 6,
+   "passed": 6
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-8B: drawing 'TOTAL LENGTH' (OCR) = TCS-schedule total",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-8B: OCR-validated drawing rows found in TCS schedule",
+   "checked": 9,
+   "passed": 9
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-8C: drawing 'TOTAL LENGTH' (OCR) = TCS-schedule total",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-8C: OCR-validated drawing rows found in TCS schedule",
+   "checked": 2,
+   "passed": 2
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-9A: OCR-validated drawing rows found in TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-9B: OCR-validated drawing rows found in TCS schedule",
+   "checked": 0,
+   "passed": 0
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-10: drawing 'TOTAL LENGTH' (OCR) = TCS-schedule total",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-10: OCR-validated drawing rows found in TCS schedule",
+   "checked": 4,
+   "passed": 4
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-11A: OCR-validated drawing rows found in TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-11B: drawing 'TOTAL LENGTH' (OCR) = TCS-schedule total",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-11B: OCR-validated drawing rows found in TCS schedule",
+   "checked": 3,
+   "passed": 3
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-12: drawing 'TOTAL LENGTH' (OCR) = TCS-schedule total",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-12: OCR-validated drawing rows found in TCS schedule",
+   "checked": 3,
+   "passed": 3
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-13A: OCR-validated drawing rows found in TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-02",
+   "description": "TCS-13B: OCR-validated drawing rows found in TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-1 = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-1: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-2 = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-2: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-3 = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-3: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-4 = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-4: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-5 = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-5: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-6 = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-6: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-7A = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-7A: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-7B = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-7B: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-8A = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-8A: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-8B = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-8B: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-8C = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-8C: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-9A = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-9A: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-9B = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-9B: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-10 = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-10: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-11A = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-11A: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-11B = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-11B: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-12 = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-12: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-13A = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-13A: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook 'Lane Configuration' length for TCS-13B = TCS schedule",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-03",
+   "description": "Cost workbook TCS-13B: sum of cross-section elements = stated width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-7B: width in drawing title is dimensioned on the drawing",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-7B: title width = TCS-schedule description width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-8A: width in drawing title is dimensioned on the drawing",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-8A: title width = TCS-schedule description width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-8B: width in drawing title is dimensioned on the drawing",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-8B: title width = TCS-schedule description width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-10: width in drawing title is dimensioned on the drawing",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-10: title width = TCS-schedule description width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-11A: width in drawing title is dimensioned on the drawing",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-11A: title width = TCS-schedule description width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-11B: width in drawing title is dimensioned on the drawing",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-11B: title width = TCS-schedule description width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-13A: width in drawing title is dimensioned on the drawing",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-13A: title width = TCS-schedule description width",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-13A: slip road and at-grade carriageway are on opposite sides",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-13B: width in drawing title is dimensioned on the drawing",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-13B: title width = TCS-schedule description width",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "TCS-04",
+   "description": "TCS-13B: slip road and at-grade carriageway are on opposite sides",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "TCS-05",
+   "description": "BC thickness on TCS drawings that show a BC layer >= Schedule B minimum",
+   "checked": 17,
+   "passed": 0
+  },
+  {
+   "rule": "TCS-05",
+   "description": "Rigid main-carriageway GSB on TCS-13 drawings >= Schedule B minimum",
+   "checked": 2,
+   "passed": 0
+  },
+  {
+   "rule": "TCS-05",
+   "description": "TCS DBM thickness shown on main-carriageway sections >= 50 mm (informational)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-05",
+   "description": "TCS WMM thickness shown on main-carriageway sections >= 250 mm (informational)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-05",
+   "description": "TCS GSB thickness shown on main-carriageway sections >= 200 mm (informational)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-06",
+   "description": "Schedule B para 5.4 rigid stretch TCS-13B matches TCS schedule extent",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "TCS-06",
+   "description": "Schedule B para 5.4 rigid stretch TCS-13A matches TCS schedule extent",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 130+250: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 130+250: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 131+300: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 131+300: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 134+560: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 134+560: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 137+585: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 137+585: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 147+320: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 147+320: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 162+950: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 162+950: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 170+800: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "VUP 170+800: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 124+400: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 124+400: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 126+080: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 126+080: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 128+035: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 128+035: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 136+310: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 136+310: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 138+255: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 138+255: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 140+310: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 140+310: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 151+465: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 151+465: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 152+795: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 152+795: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 159+135: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 159+135: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 161+930: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 161+930: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 164+900: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 164+900: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 172+480: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-01",
+   "description": "LVUP 172+480: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "Flyover 121+325: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "Flyover 121+325: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "Flyover 149+000: at-grade junction listed within 5 m (Schedule B para 3.2)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "Flyover 149+000: estimate chainage within 5 m",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "PUP 121+080: width in Schedule B = estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "PUP 125+322: width in Schedule B = estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "PUP 127+560: width in Schedule B = estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-01",
+   "description": "PUP 135+755: width in Schedule B = estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "PUP 145+170: width in Schedule B = estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "PUP 146+130: width in Schedule B = estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "PUP 147+170: width in Schedule B = estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-01",
+   "description": "PUP 147+470: width in Schedule B = estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "PUP 172+380: width in Schedule B = estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-01",
+   "description": "PUP 172+640: width in Schedule B = estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Major bridge 133+100: span arrangement equal in Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Major bridge 133+100: deck width equal in Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Major bridge 133+700: span arrangement equal in Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Major bridge 133+700: deck width equal in Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Major bridge 135+540: span arrangement equal in Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Major bridge 135+540: deck width equal in Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Major bridge 147+970: span arrangement equal in Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Major bridge 147+970: deck width equal in Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Major bridge 160+670: span arrangement equal in Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Major bridge 160+670: deck width equal in Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 119+192: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 121+570: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 122+505: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 126+133: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 127+505: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 129+848: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 130+575: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 131+038: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 138+830: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 142+054: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 144+810: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 150+946: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 155+103: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 158+450: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 159+885: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 166+053: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 167+217: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 168+410: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 150+250: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 117+585: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 124+070: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 131+650: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 134+210: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 135+100: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 142+990: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-02",
+   "description": "Minor bridge 155+893: chainage, span and width agree between Schedule B and estimate",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "STR-03",
+   "description": "Pipe culverts: estimate list equals Schedule B para 7.2.2 (count and chainage)",
+   "checked": 22,
+   "passed": 22
+  },
+  {
+   "rule": "STR-03",
+   "description": "Box culverts: estimate list equals Schedule B paras 7.2.5 + 7.2.8 (count and chainage)",
+   "checked": 92,
+   "passed": 89
+  },
+  {
+   "rule": "STR-04",
+   "description": "Existing major bridge (Karjan) has an explicit reconstruct/retain statement in Schedule B",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "SIGN-01",
+   "description": "Schedule C signs, category I (Mandatory/Regulatory): total = sum of rows",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "SIGN-01",
+   "description": "Schedule C signs, category II (Cautionary/Warning): total = sum of rows",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "SIGN-01",
+   "description": "Schedule C signs, category III (Chevron): total = sum of rows",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "SIGN-01",
+   "description": "Schedule C signs, category IV (Object hazard marker): total = sum of rows",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "SIGN-01",
+   "description": "Schedule C signs, category V-I (Informatory (<=0.9 sqm)): total = sum of rows",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "SIGN-01",
+   "description": "Schedule C signs, category V-II (Informatory (>0.9 sqm) / gantry): total = sum of rows",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "SIGN-01",
+   "description": "Schedule C signs, category V-II (Informatory (>0.9 sqm) / gantry): total = sum of rows",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "SIGN-01",
+   "description": "Schedule C signs, category VI (Facility information): total = sum of rows",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "SIGN-01",
+   "description": "Schedule C signs, category VII (Other useful information): total = sum of rows",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "SIGN-01",
+   "description": "Schedule C signs, category VIII (Route marker): total = sum of rows",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "SIGN-02",
+   "description": "Kilometre markers = 2 x whole kilometres of project length",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "SIGN-02",
+   "description": "Hectometre markers consistent with 100 m spacing on both sides",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "SIGN-03",
+   "description": "Curve warning signs (52) >= 2 x curves with R < 300 m (17 curves)",
+   "checked": 1,
+   "passed": 1
+  },
+  {
+   "rule": "FAC-01",
+   "description": "Toll-plaza service-road stretch is covered by a TCS with a service road",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "FAC-02",
+   "description": "Bus shelters and bays: Schedule C = estimate",
+   "checked": 2,
+   "passed": 1
+  },
+  {
+   "rule": "GEO-01",
+   "description": "80 km/h stretches in alignment report fall inside Schedule D Annex-II",
+   "checked": 16,
+   "passed": 12
+  },
+  {
+   "rule": "GEO-02",
+   "description": "Curve radius >= minimum radius for design speed (R = V^2 / 127(e+f), e=7%, f=0.15)",
+   "checked": 100,
+   "passed": 100
+  },
+  {
+   "rule": "GEO-02",
+   "description": "Superelevation <= 7%",
+   "checked": 100,
+   "passed": 100
+  },
+  {
+   "rule": "REF-01",
+   "description": "MoRTH circular RT-25035/07/2023 cited with one consistent date across Schedules B, C, D",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "REF-02",
+   "description": "Schedule D names a single governing Manual",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "REF-03",
+   "description": "Environmental-clearance statements consistent between Schedule A and Schedule C",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "REF-03",
+   "description": "Wildlife-sanctuary stretches in Schedule A lie inside the realigned length 133+560-139+960 (DPR: no wildlife clearance needed)",
+   "checked": 2,
+   "passed": 2
+  },
+  {
+   "rule": "REF-03",
+   "description": "Eco-Sensitive-Zone clearance listed in the DPR is also stated in Schedule A Annex-IV",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "REF-04",
+   "description": "Schedule A junction list is in increasing chainage order",
+   "checked": 49,
+   "passed": 48
+  },
+  {
+   "rule": "REF-04",
+   "description": "Length of existing highway quoted consistently (56.355 km)",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "REF-05",
+   "description": "Schedule C tolling provisions consistent with a Multi-Lane Free Flow (MLFF) system",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "COST-01",
+   "description": "Cost workbook contains no #REF!/#N/A/#DIV/0! error cells",
+   "checked": 74,
+   "passed": 38
+  },
+  {
+   "rule": "COST-02",
+   "description": "Cost workbook contains no names of other projects/locations",
+   "checked": 1,
+   "passed": 0
+  },
+  {
+   "rule": "COST-03",
+   "description": "Rows of workbook 'TCS Schedule' sheet identical to the project TCS schedule",
+   "checked": 53,
+   "passed": 0
+  }
+ ]
+}
